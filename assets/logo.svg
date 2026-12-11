@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 150">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3FE0A0"/><stop offset=".5" stop-color="#12A36B"/><stop offset="1" stop-color="#0A5C3D"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8EF5C8"/><stop offset="1" stop-color="#18B878"/></linearGradient>
+<linearGradient id="oro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E3A8"/><stop offset=".5" stop-color="#D9B867"/><stop offset="1" stop-color="#A9853A"/></linearGradient>
+</defs>
+<!-- contorno talla esmeralda -->
+<path d="M30 8 H90 L112 30 V120 L90 142 H30 L8 120 V30 Z" fill="url(#g1)" stroke="url(#oro)" stroke-width="4" stroke-linejoin="round"/>
+<!-- escalones -->
+<path d="M36 22 H84 L98 36 V114 L84 128 H36 L22 114 V36 Z" fill="none" stroke="#7FF0BF" stroke-opacity=".55" stroke-width="2"/>
+<path d="M42 36 H78 L84 42 V108 L78 114 H42 L36 108 V42 Z" fill="url(#g2)" fill-opacity=".55" stroke="#C8FBE3" stroke-opacity=".7" stroke-width="1.6"/>
+<!-- aristas de esquina -->
+<g stroke="#C8FBE3" stroke-opacity=".6" stroke-width="1.4">
+<path d="M30 8 L42 36 M90 8 L78 36 M112 30 L84 42 M112 120 L84 108 M90 142 L78 114 M30 142 L42 114 M8 120 L36 108 M8 30 L36 42"/>
+</g>
+<!-- brillo -->
+<path d="M44 40 L60 40 L48 60 Z" fill="#fff" fill-opacity=".35"/>
+</svg>
